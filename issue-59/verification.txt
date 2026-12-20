@@ -1,0 +1,25 @@
+Tilawa issue #59 | On-device recitation verification
+Apple Silicon MacBook Pro | macOS 26.2 | Node 23.1.0 ARM64 | ONNX Runtime 1.30.0
+
+LITE | 2026-12-20T17:40:18.424Z baseline | 2026-12-20T17:40:55.989Z candidate (UTC)
+yasin-clean | clean control | checker events: 0 | counted mistakes: 0
+yasin-cut-5-8 | omitted_word at 36:2:1 | default 12.880 s | afterWords=2 8.480 s | 4.400 s earlier | default due at 8.480 s
+yasin-cut-8-11 | omitted_word at 36:3:1 | default 20.360 s | afterWords=2 9.400 s | 10.960 s earlier | default due at 9.400 s
+yasin-cut-12-15 | unchanged checker output | suspected omitted_word, uncertain omitted_word
+falaq-clean | clean control | checker events: 0 | counted mistakes: 0
+falaq-skip-3 | skipped_passage at 113:3:1 | default 21.440 s | afterWords=2 15.520 s | 5.920 s earlier | default due at 15.520 s
+nas-clean | clean control | checker events: 0 | counted mistakes: 0
+nas-skip-3 | omitted_word at 114:3:1 | default 23.360 s | afterWords=2 14.240 s | 9.120 s earlier | default due at 14.240 s
+
+FULL | 2026-12-20T17:40:18.424Z baseline | 2026-12-20T17:40:55.989Z candidate (UTC)
+yasin-clean | clean control | checker events: 0 | counted mistakes: 0
+yasin-cut-5-8 | omitted_word at 36:2:1 | default 12.880 s | afterWords=2 8.480 s | 4.400 s earlier | default due at 8.480 s
+yasin-cut-8-11 | omitted_word at 36:3:1 | default 20.360 s | afterWords=2 9.400 s | 10.960 s earlier | default due at 9.400 s
+yasin-cut-12-15 | unchanged checker output | suspected wrong_word, confirmed wrong_word
+falaq-clean | clean control | checker events: 0 | counted mistakes: 0
+falaq-skip-3 | skipped_passage at 113:3:1 | default 21.440 s | afterWords=2 15.520 s | 5.920 s earlier | default due at 15.520 s
+nas-clean | clean control | checker events: 0 | counted mistakes: 0
+nas-skip-3 | omitted_word at 114:3:1 | default 23.360 s | afterWords=2 14.240 s | 9.120 s earlier | default due at 14.240 s
+
+48 full event-stream comparisons matched in default declared and both free modes.
+8 matching omissions confirmed earlier with afterWords=2.
