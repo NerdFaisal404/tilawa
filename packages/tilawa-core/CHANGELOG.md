@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Concurrent sessions.** Sessions of one Tilawa instance queue their audio inference. In the browser, Lite and Full instances in the same page or worker share a queue for their ONNX Runtime calls.
+
 - **`providers` on Node.** `createTilawa({ providers })` from `@tilawa/core/node` passes the ONNX Runtime execution providers through (e.g. `["cuda", "cpu"]` on a Linux server), as React Native already does; the default stays `["cpu"]`. It applies to models loaded from a custom `storage`. `modelDir` and the default cache directory get it at the next engine promotion, which must also forward `providers` in `src/node.ts` (`loadNodeModel`, `loadNodeTier`).
 
 ## 2.5.1

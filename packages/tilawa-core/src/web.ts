@@ -14,7 +14,7 @@ import { MicrophoneError, SessionEndedError } from "./errors.js";
 import { createTilawaWith, fetchReference, holding, tierKey } from "./tilawa.js";
 import type { Microphone, MicrophoneOptions, Platform, PreparedMicrophone, Tilawa, TilawaOptions } from "./tilawa.js";
 import type { TelemetryStore } from "./telemetry.js";
-import { internals } from "./session.js";
+import { createAudioQueue, internals } from "./session.js";
 import type { EngineEvent, TilawaSession } from "./session.js";
 import { DEFAULTS } from "./defaults.js";
 import { autoWebTier } from "./web-device.js";
@@ -39,7 +39,10 @@ export function createTilawa(options: WebTilawaOptions = {}): Promise<Tilawa> {
 const defaultStorage = (): ModelStorage =>
   typeof caches !== "undefined" ? cacheStorage(DEFAULTS.cacheName) : memoryStorage();
 
+// Lite, Full and the word verifier use the same ONNX Runtime in this page or worker.
+const runAudio = createAudioQueue();
 const web: Platform<WebTilawaOptions> = {
+  runAudio,
   autoTier: (): TierName => autoWebTier(globalThis.navigator ?? {}),
   async loadModel(o, ctx) {
     const storage = o.storage ?? defaultStorage();
@@ -53,7 +56,7 @@ const web: Platform<WebTilawaOptions> = {
     ctx.progress("model", fetched.bytes.length, fetched.bytes.length, fetched.fromCache);
     ctx.progress("warmup", 0, 1, fetched.fromCache);
     const version = (ort.env as { versions?: { web?: string } }).versions?.web;
-    const model = await loadWebModel({
+    const model = await runAudio(() => loadWebModel({
       tier: ctx.tier,
       registry: ctx.registry,
       storage: holding(tierKey(fetched.tier), fetched.bytes),
@@ -62,17 +65,17 @@ const web: Platform<WebTilawaOptions> = {
       providers: o.providers ?? ["wasm"],
       threads: o.threads,
       wasmPaths: o.wasmPaths ?? (version ? `${ctx.assetBase}runtime/ort/${version}/` : undefined),
-    });
+    }));
     ctx.progress("warmup", 1, 1, fetched.fromCache);
     const t = fetched.tier;
     const vSpec = o.wordVerifier === undefined ? ctx.registry.verifier : undefined;
     if (vSpec && vSpec.inventory === model.manifest.inventory) {
       try {
         const vf = await fetchWordVerifier({ verifier: vSpec, storage, fetch: ctx.fetch });
-        const vBackend = await ortBackend(ort as unknown as OrtModule, vf.bytes, "onnxruntime-web", {
+        const vBackend = await runAudio(() => ortBackend(ort as unknown as OrtModule, vf.bytes, "onnxruntime-web", {
           executionProviders: ["wasm"],
           intraOpNumThreads: o.threads ?? 1,
-        });
+        }));
         model.wordVerifier = createWordVerifier(vSpec, vBackend);
       } catch {
         // Optional on older mirrors that do not serve the v5 word verifier yet.
