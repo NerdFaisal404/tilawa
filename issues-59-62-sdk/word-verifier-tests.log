@@ -1,0 +1,26 @@
+
+ RUN  v4.1.12 /private/tmp/tilawa-consonant-promotion.AZqZo1/packages/sdk
+
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > normalizes per-mel-bin CMVN accurately 2ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > aligns target tokens cleanly with 20 ms CTC Viterbi 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > detects short vowel swap and missing shadda/ghunna through createWordVerifier 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > an omitted internal short vowel > reports the shortened word for a missing a 2ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > an omitted internal short vowel > reports the shortened word for a missing i 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > an omitted internal short vowel > reports the shortened word for a missing u 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > an omitted internal short vowel > needs both heads and preserves accepted forms and pauses 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > an omitted internal short vowel > keeps a real replacement and honors the selected classes and thresholds 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > a consonant outside the makharij table > reports a word-initial waw read as fa, and fa as waw 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > a consonant outside the makharij table > stays silent on the word as written, and on a swap that makes no word of the reference 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > a consonant outside the makharij table > reports a swap that makes another word of the reference 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > a consonant outside the makharij table > honors accepted forms, the isolated form, the selected classes and thresholds 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > requires stronger evidence of omission on long holds and at word boundaries 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > reads acoustic gemination peak across the consonant occupancy span when CTC spikes at an edge 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > still flags a genuine dropped shadda and never borrows gemination across neighbor midpoints 1ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > preserves explicit gemProbBelow thresholds over the local gemination peak 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > skips word-initial cross-word idgham after a pause while keeping connected idgham and sun-letter shaddas 0ms
+ ✓ test/word-verifier.test.ts > v5 LocalWordMicroscope verifier > runs the real 2.2 MB int8 ONNX verifier in onnxruntime-node 1271ms
+
+ Test Files  1 passed (1)
+      Tests  18 passed (18)
+   Start at  18:14:49
+   Duration  1.76s (transform 308ms, setup 0ms, import 358ms, tests 1.29s, environment 0ms)

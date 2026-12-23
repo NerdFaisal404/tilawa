@@ -1,0 +1,1542 @@
+{
+  "browser": "158.0.8127.18",
+  "arch": "arm64",
+  "mode": "baseline",
+  "tier": "full",
+  "model": {
+    "id": "tilawa-v3-full-c16-l256-int8",
+    "version": "1",
+    "sha256": "411d8e8b2767953c456bb0fe1daa937b7de8631f8e88e8fbed647c3b09c4f6b0",
+    "tier": "full",
+    "backend": "onnxruntime-web/wasm",
+    "fallbacks": [],
+    "wordVerifier": {
+      "id": "tilawa-v5-word-microscope-int8",
+      "version": "1",
+      "sha256": "419d9d508b8898e015043e64611961d63cbcee956f963f965b62f63827058013"
+    }
+  },
+  "referenceCases": [
+    {
+      "name": "cross-page",
+      "exception": "RangeError",
+      "message": "No passage undefined:undefined-undefined"
+    },
+    {
+      "name": "descending-ayah-cross-surah",
+      "exception": "RangeError",
+      "message": "No passage undefined:undefined-undefined"
+    },
+    {
+      "name": "reversed-surahs",
+      "exception": "RangeError",
+      "message": "No passage undefined:undefined-undefined"
+    }
+  ],
+  "runs": [
+    {
+      "name": "yasin-clean",
+      "passage": {
+        "surah": 36,
+        "fromAyah": 1,
+        "toAyah": 5,
+        "from": {
+          "surah": 36,
+          "ayah": 1,
+          "word": 1
+        },
+        "to": {
+          "surah": 36,
+          "ayah": 5,
+          "word": 3
+        }
+      },
+      "first": "36:1:1",
+      "last": "36:5:3",
+      "checker": [],
+      "events": [
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 600,
+          "referenceVersion": "ref-v3",
+          "expected": null,
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 1,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "acquiring"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 3840,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 1,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 1,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 4800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 2,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 2,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 6240,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 2,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 2,
+                  "word": 2
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 9800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 3,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 3,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                }
+              },
+              "confidence": 0.7924397031539888,
+              "cost": 0.03125,
+              "per": 0.045454545454545456
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 11320,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 3,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 3,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 2
+                }
+              },
+              "confidence": 0.8177842565597667,
+              "cost": 0.03125,
+              "per": 0.03571428571428571
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 11960,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 3,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 3,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 3
+                }
+              },
+              "confidence": 0.8341836734693877,
+              "cost": 0.03125,
+              "per": 0.029411764705882353
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 15800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 1
+                }
+              },
+              "confidence": 0.9335548172757475,
+              "cost": 0,
+              "per": 0.023255813953488372
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 16320,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 2
+                }
+              },
+              "confidence": 0.939209726443769,
+              "cost": 0,
+              "per": 0.02127659574468085
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 18240,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 3
+                }
+              },
+              "confidence": 0.9460916442048517,
+              "cost": 0,
+              "per": 0.018867924528301886
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 21960,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 1
+                }
+              },
+              "confidence": 0.7444797591167615,
+              "cost": 0.0625,
+              "per": 0.03278688524590164
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 24160,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 2
+                }
+              },
+              "confidence": 0.7524009603841536,
+              "cost": 0.0625,
+              "per": 0.029411764705882353
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 25240,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 3
+                }
+              },
+              "confidence": 0.758843537414966,
+              "cost": 0.0625,
+              "per": 0.02666666666666667
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 27640,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 3
+                }
+              },
+              "confidence": 0.758843537414966,
+              "cost": 0.0625,
+              "per": 0.02666666666666667
+            }
+          ],
+          "state": "locked"
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "name": "yasin-cut-default",
+      "passage": {
+        "surah": 36,
+        "fromAyah": 1,
+        "toAyah": 5,
+        "from": {
+          "surah": 36,
+          "ayah": 1,
+          "word": 1
+        },
+        "to": {
+          "surah": 36,
+          "ayah": 5,
+          "word": 3
+        }
+      },
+      "first": "36:1:1",
+      "last": "36:5:3",
+      "checker": [
+        {
+          "state": "suspected",
+          "word": "36:2:1",
+          "errorClass": "omitted_word",
+          "timeMs": 7960
+        },
+        {
+          "state": "suspected",
+          "word": "36:2:1",
+          "errorClass": "omitted_word",
+          "timeMs": 8480
+        },
+        {
+          "state": "confirmed",
+          "word": "36:2:1",
+          "errorClass": "omitted_word",
+          "timeMs": 12880
+        }
+      ],
+      "events": [
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 600,
+          "referenceVersion": "ref-v3",
+          "expected": null,
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 1,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "acquiring"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 3840,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 1,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 1,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 4800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 2,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 2,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "checker",
+          "v": 1,
+          "id": "36:2:1#1",
+          "timeMs": 7960,
+          "state": "suspected",
+          "errorClass": "omitted_word",
+          "location": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "expected": "وaلقuرءAنiلحaكIم",
+          "confidence": 0.860742857142857,
+          "occurrence": 1
+        },
+        {
+          "type": "checker",
+          "v": 1,
+          "id": "36:2:1#1",
+          "timeMs": 8480,
+          "state": "suspected",
+          "errorClass": "omitted_word",
+          "location": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "expected": "وaلقuرءAنiلحaكIم",
+          "confidence": 0.860742857142857,
+          "occurrence": 1,
+          "due": true
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 9080,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 3,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 3,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 3
+                }
+              },
+              "confidence": 0.2855357142857142,
+              "cost": 0.2500625,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 12800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "checker",
+          "v": 1,
+          "id": "36:2:1#1",
+          "timeMs": 12880,
+          "state": "confirmed",
+          "errorClass": "omitted_word",
+          "location": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "expected": "وaلقuرءAنiلحaكIم",
+          "confidence": 0.860742857142857,
+          "occurrence": 1
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 13360,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 2
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 15240,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 3
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 19040,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 1
+                }
+              },
+              "confidence": 0.8456632653061225,
+              "cost": 0.03125,
+              "per": 0.025
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 21120,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 2
+                }
+              },
+              "confidence": 0.8553517151541468,
+              "cost": 0.03125,
+              "per": 0.02127659574468085
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 22280,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 3
+                }
+              },
+              "confidence": 0.8625283446712018,
+              "cost": 0.03125,
+              "per": 0.018518518518518517
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 24320,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 3
+                }
+              },
+              "confidence": 0.8625283446712018,
+              "cost": 0.03125,
+              "per": 0.018518518518518517
+            }
+          ],
+          "state": "locked"
+        }
+      ],
+      "mistakes": [
+        {
+          "errorClass": "omitted_word",
+          "word": "36:2:1",
+          "timeMs": 12880
+        }
+      ]
+    },
+    {
+      "name": "yasin-cut-opt-in",
+      "passage": {
+        "surah": 36,
+        "fromAyah": 1,
+        "toAyah": 5,
+        "from": {
+          "surah": 36,
+          "ayah": 1,
+          "word": 1
+        },
+        "to": {
+          "surah": 36,
+          "ayah": 5,
+          "word": 3
+        }
+      },
+      "first": "36:1:1",
+      "last": "36:5:3",
+      "checker": [
+        {
+          "state": "suspected",
+          "word": "36:2:1",
+          "errorClass": "omitted_word",
+          "timeMs": 7960
+        },
+        {
+          "state": "suspected",
+          "word": "36:2:1",
+          "errorClass": "omitted_word",
+          "timeMs": 8480
+        },
+        {
+          "state": "confirmed",
+          "word": "36:2:1",
+          "errorClass": "omitted_word",
+          "timeMs": 12880
+        }
+      ],
+      "events": [
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 600,
+          "referenceVersion": "ref-v3",
+          "expected": null,
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 1,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "acquiring"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 3840,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 1,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 1,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 4800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 2,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 1,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 2,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "checker",
+          "v": 1,
+          "id": "36:2:1#1",
+          "timeMs": 7960,
+          "state": "suspected",
+          "errorClass": "omitted_word",
+          "location": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "expected": "وaلقuرءAنiلحaكIم",
+          "confidence": 0.860742857142857,
+          "occurrence": 1
+        },
+        {
+          "type": "checker",
+          "v": 1,
+          "id": "36:2:1#1",
+          "timeMs": 8480,
+          "state": "suspected",
+          "errorClass": "omitted_word",
+          "location": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "expected": "وaلقuرءAنiلحaكIم",
+          "confidence": 0.860742857142857,
+          "occurrence": 1,
+          "due": true
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 9080,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 3,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 3,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 3
+                }
+              },
+              "confidence": 0.2855357142857142,
+              "cost": 0.2500625,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 12800,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 1
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "checker",
+          "v": 1,
+          "id": "36:2:1#1",
+          "timeMs": 12880,
+          "state": "confirmed",
+          "errorClass": "omitted_word",
+          "location": {
+            "surah": 36,
+            "ayah": 2,
+            "word": 1
+          },
+          "expected": "وaلقuرءAنiلحaكIم",
+          "confidence": 0.860742857142857,
+          "occurrence": 1
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 13360,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 2
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 15240,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 4,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 4,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 4,
+                  "word": 3
+                }
+              },
+              "confidence": 1,
+              "cost": 0,
+              "per": 0
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 19040,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 1
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 1
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 1
+                }
+              },
+              "confidence": 0.8456632653061225,
+              "cost": 0.03125,
+              "per": 0.025
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 21120,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 2
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 2
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 2
+                }
+              },
+              "confidence": 0.8553517151541468,
+              "cost": 0.03125,
+              "per": 0.02127659574468085
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 22280,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 3
+                }
+              },
+              "confidence": 0.8625283446712018,
+              "cost": 0.03125,
+              "per": 0.018518518518518517
+            }
+          ],
+          "state": "locked"
+        },
+        {
+          "type": "position",
+          "v": 1,
+          "timeMs": 24320,
+          "referenceVersion": "ref-v3",
+          "expected": {
+            "surah": 36,
+            "ayah": 5,
+            "word": 3
+          },
+          "observed": [
+            {
+              "word": {
+                "surah": 36,
+                "ayah": 5,
+                "word": 3
+              },
+              "span": {
+                "start": {
+                  "surah": 36,
+                  "ayah": 3,
+                  "word": 1
+                },
+                "end": {
+                  "surah": 36,
+                  "ayah": 5,
+                  "word": 3
+                }
+              },
+              "confidence": 0.8625283446712018,
+              "cost": 0.03125,
+              "per": 0.018518518518518517
+            }
+          ],
+          "state": "locked"
+        }
+      ],
+      "mistakes": [
+        {
+          "errorClass": "omitted_word",
+          "word": "36:2:1",
+          "timeMs": 12880
+        }
+      ]
+    }
+  ]
+}
