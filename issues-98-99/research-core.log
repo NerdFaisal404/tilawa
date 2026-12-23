@@ -1,0 +1,8 @@
+
+ RUN  v4.1.12 /Users/faisalahmed/Desktop/open-source-contribution/tilawa/.worktrees/position-event-metadata/packages/core
+
+
+ Test Files  66 passed (66)
+      Tests  884 passed | 16 expected fail (900)
+   Start at  18:17:58
+   Duration  66.64s (transform 3.26s, setup 0ms, import 20.14s, tests 224.11s, environment 4ms)

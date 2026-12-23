@@ -1,0 +1,1187 @@
+{
+  "arch": "arm64",
+  "node": "v23.1.0",
+  "platform": "darwin",
+  "cases": [
+    {
+      "tier": "full",
+      "label": "fatiha-4s-20s-silence",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 5,
+      "matchedLegacyEvents": 6,
+      "firstLock": {
+        "ms": 520,
+        "word": "1:1:1",
+        "support": {
+          "matched": 5,
+          "covered": 5,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 520,
+          "word": "1:1:1",
+          "support": {
+            "matched": 5,
+            "covered": 5,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 720,
+          "word": "1:1:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1360,
+          "word": "1:1:3",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 7
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2720,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3520,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "full",
+      "label": "fatiha-clean",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 5,
+      "matchedLegacyEvents": 6,
+      "firstLock": {
+        "ms": 520,
+        "word": "1:1:1",
+        "support": {
+          "matched": 5,
+          "covered": 5,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 520,
+          "word": "1:1:1",
+          "support": {
+            "matched": 5,
+            "covered": 5,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 720,
+          "word": "1:1:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1360,
+          "word": "1:1:3",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 7
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2720,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3520,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "full",
+      "label": "ikhlas-3.6s",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 4,
+      "matchedLegacyEvents": 6,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3280,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "full",
+      "label": "ikhlas-cut-3.5-4.7s",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 6,
+      "matchedLegacyEvents": 11,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6800,
+          "word": "112:1:3",
+          "support": {
+            "matched": 4,
+            "covered": 4,
+            "length": 4
+          },
+          "confidence": 0.4804155844155844
+        },
+        {
+          "ms": 7800,
+          "word": "112:2:2",
+          "support": {
+            "matched": 4,
+            "covered": 4,
+            "length": 5
+          },
+          "confidence": 0.1428081632653061
+        },
+        {
+          "ms": 8120,
+          "word": "112:2:2",
+          "support": {
+            "matched": 4,
+            "covered": 4,
+            "length": 5
+          },
+          "confidence": 0.1428081632653061
+        }
+      ],
+      "mistakes": [
+        {
+          "type": "omitted_word",
+          "word": "112:1:4"
+        }
+      ]
+    },
+    {
+      "tier": "full",
+      "label": "ikhlas-clean",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 7,
+      "matchedLegacyEvents": 9,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3720,
+          "word": "112:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6240,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0.4606413994169096
+        },
+        {
+          "ms": 8640,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.4032830523513753
+        },
+        {
+          "ms": 9400,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.4032830523513753
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "full",
+      "label": "ikhlas-clean-global-lock",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 4,
+      "matchedLegacyEvents": 8,
+      "firstLock": {
+        "ms": 4000,
+        "word": "112:1:4",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 4000,
+          "word": "112:1:4",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6240,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0
+        },
+        {
+          "ms": 8640,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.26885536823425016
+        },
+        {
+          "ms": 9400,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.26885536823425016
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "full",
+      "label": "ikhlas-clean-local-guards-disabled",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 7,
+      "matchedLegacyEvents": 9,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3720,
+          "word": "112:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6240,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0.4606413994169096
+        },
+        {
+          "ms": 8640,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.4032830523513753
+        },
+        {
+          "ms": 9400,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.4032830523513753
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "full",
+      "label": "ikhlas-clean-free",
+      "model": "tilawa-v3-full-c16-l256-int8",
+      "positions": 4,
+      "matchedLegacyEvents": 8,
+      "firstLock": {
+        "ms": 4000,
+        "word": "112:1:4",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 4000,
+          "word": "112:1:4",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6240,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0
+        },
+        {
+          "ms": 8640,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.26885536823425016
+        },
+        {
+          "ms": 9400,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.26885536823425016
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "fatiha-4s-20s-silence",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 5,
+      "matchedLegacyEvents": 6,
+      "firstLock": {
+        "ms": 520,
+        "word": "1:1:1",
+        "support": {
+          "matched": 5,
+          "covered": 5,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 520,
+          "word": "1:1:1",
+          "support": {
+            "matched": 5,
+            "covered": 5,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 720,
+          "word": "1:1:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1360,
+          "word": "1:1:3",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 7
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2720,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3520,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "fatiha-clean",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 5,
+      "matchedLegacyEvents": 6,
+      "firstLock": {
+        "ms": 520,
+        "word": "1:1:1",
+        "support": {
+          "matched": 5,
+          "covered": 5,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 520,
+          "word": "1:1:1",
+          "support": {
+            "matched": 5,
+            "covered": 5,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 720,
+          "word": "1:1:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1360,
+          "word": "1:1:3",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 7
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2720,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3520,
+          "word": "1:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "ikhlas-3.6s",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 4,
+      "matchedLegacyEvents": 6,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3280,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "ikhlas-cut-3.5-4.7s",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 7,
+      "matchedLegacyEvents": 11,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 5160,
+          "word": "112:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6800,
+          "word": "112:1:3",
+          "support": {
+            "matched": 4,
+            "covered": 4,
+            "length": 4
+          },
+          "confidence": 0.5236904761904762
+        },
+        {
+          "ms": 8120,
+          "word": "112:2:2",
+          "support": {
+            "matched": 4,
+            "covered": 4,
+            "length": 5
+          },
+          "confidence": 0.1801519016697588
+        },
+        {
+          "ms": 8120,
+          "word": "112:2:2",
+          "support": {
+            "matched": 4,
+            "covered": 4,
+            "length": 5
+          },
+          "confidence": 0.1801519016697588
+        }
+      ],
+      "mistakes": [
+        {
+          "type": "omitted_word",
+          "word": "112:1:4"
+        }
+      ]
+    },
+    {
+      "tier": "lite",
+      "label": "ikhlas-clean",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 7,
+      "matchedLegacyEvents": 9,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3720,
+          "word": "112:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6280,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0.6490904053929264
+        },
+        {
+          "ms": 8560,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.5502440106477374
+        },
+        {
+          "ms": 9320,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.5502440106477374
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "ikhlas-clean-global-lock",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 4,
+      "matchedLegacyEvents": 8,
+      "firstLock": {
+        "ms": 4000,
+        "word": "112:1:4",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 4000,
+          "word": "112:1:4",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6280,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0.03961584633853536
+        },
+        {
+          "ms": 8560,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.393670511682934
+        },
+        {
+          "ms": 9320,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.393670511682934
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "ikhlas-clean-local-guards-disabled",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 7,
+      "matchedLegacyEvents": 9,
+      "firstLock": {
+        "ms": 1480,
+        "word": "112:1:1",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 3
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 1480,
+          "word": "112:1:1",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 3
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 1520,
+          "word": "112:1:2",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 2440,
+          "word": "112:1:3",
+          "support": {
+            "matched": 2,
+            "covered": 2,
+            "length": 4
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 3720,
+          "word": "112:1:4",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6280,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0.6490904053929264
+        },
+        {
+          "ms": 8560,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.5502440106477374
+        },
+        {
+          "ms": 9320,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.5502440106477374
+        }
+      ],
+      "mistakes": []
+    },
+    {
+      "tier": "lite",
+      "label": "ikhlas-clean-free",
+      "model": "tilawa-v3-lite-c16-l256-int8",
+      "positions": 4,
+      "matchedLegacyEvents": 8,
+      "firstLock": {
+        "ms": 4000,
+        "word": "112:1:4",
+        "support": {
+          "matched": 3,
+          "covered": 3,
+          "length": 5
+        },
+        "confidence": 1
+      },
+      "locks": [
+        {
+          "ms": 4000,
+          "word": "112:1:4",
+          "support": {
+            "matched": 3,
+            "covered": 3,
+            "length": 5
+          },
+          "confidence": 1
+        },
+        {
+          "ms": 6280,
+          "word": "112:2:1",
+          "support": {
+            "matched": 0,
+            "covered": 1,
+            "length": 6
+          },
+          "confidence": 0.03961584633853536
+        },
+        {
+          "ms": 8560,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.393670511682934
+        },
+        {
+          "ms": 9320,
+          "word": "112:2:2",
+          "support": {
+            "matched": 1,
+            "covered": 1,
+            "length": 5
+          },
+          "confidence": 0.393670511682934
+        }
+      ],
+      "mistakes": []
+    }
+  ]
+}

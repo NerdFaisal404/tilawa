@@ -1,0 +1,8 @@
+
+ RUN  v4.1.12 /Users/faisalahmed/Desktop/open-source-contribution/tilawa/.worktrees/position-event-metadata/packages/sdk
+
+
+ Test Files  15 passed | 1 skipped (16)
+      Tests  63 passed | 2 skipped (65)
+   Start at  18:19:05
+   Duration  10.69s (transform 1.05s, setup 0ms, import 5.55s, tests 20.12s, environment 1ms)
