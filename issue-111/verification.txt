@@ -1,0 +1,15 @@
+Tilawa #111 shared browser inference
+Chromium 158.0.8127.18 | arm64 | Node v22.24.0 harness
+Baseline, eight-second inputs: serial 75 calls with no errors; concurrent Lite and Full reproduced operation does not support unaligned accesses.
+Baseline same-session guard detected 1 overlap.
+Fixed, eight-second inputs: all nine sessions completed. All position and checker event sequences match the baseline serial control.
+Fixed, whole recordings: 24 completed sessions, 3824 model calls, zero inference errors and zero same-session overlap.
+All whole-recording event sequences match their serial controls, both with pronunciation checking on and off.
+serial pronunciation=false calls=441 follow-through=560b2bb60af6 surah-112=20346ed95215 surah-111=258a68fbbfa4
+split pronunciation=false calls=441 follow-through=560b2bb60af6 surah-112=20346ed95215 surah-111=258a68fbbfa4
+concurrent pronunciation=false calls=441 follow-through=560b2bb60af6 surah-112=20346ed95215 surah-111=258a68fbbfa4
+guarded pronunciation=false calls=441 follow-through=560b2bb60af6 surah-112=20346ed95215 surah-111=258a68fbbfa4
+serial pronunciation=true calls=515 follow-through=56bcf98f1ac6 surah-112=234f61e43e96 surah-111=d32778fb4e0e
+split pronunciation=true calls=515 follow-through=56bcf98f1ac6 surah-112=234f61e43e96 surah-111=d32778fb4e0e
+concurrent pronunciation=true calls=515 follow-through=56bcf98f1ac6 surah-112=234f61e43e96 surah-111=d32778fb4e0e
+guarded pronunciation=true calls=515 follow-through=56bcf98f1ac6 surah-112=234f61e43e96 surah-111=d32778fb4e0e
