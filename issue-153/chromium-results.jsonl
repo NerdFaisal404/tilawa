@@ -1,0 +1,5 @@
+{"browser":"158.0.8127.18"}
+{"build":"baseline","prepared":false,"errorName":"MicrophoneError","failedTrack":"live","failedContext":"running","workletUrlRevoked":false,"failedSessionState":"active","retryReachedLastWord":true,"retryTrackAfterStop":"ended","retryContextAfterStop":"closed"}
+{"build":"baseline","prepared":true,"errorName":"MicrophoneError","failedTrack":"ended","failedContext":"closed","workletUrlRevoked":false,"failedSessionState":"active","retryReachedLastWord":true,"retryTrackAfterStop":"ended","retryContextAfterStop":"closed"}
+{"build":"candidate","prepared":true,"errorName":"MicrophoneError","failedTrack":"ended","failedContext":"closed","workletUrlRevoked":true,"failedSessionState":"active","retryReachedLastWord":true,"retryTrackAfterStop":"ended","retryContextAfterStop":"closed"}
+{"build":"candidate","prepared":false,"errorName":"MicrophoneError","failedTrack":"ended","failedContext":"closed","workletUrlRevoked":true,"failedSessionState":"active","retryReachedLastWord":true,"retryTrackAfterStop":"ended","retryContextAfterStop":"closed"}
