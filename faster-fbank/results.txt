@@ -1,0 +1,16 @@
+$ fbank-compare.mjs bits
+{ minutes: 23.7, values: 11345760, different: 0 }
+$ fbank-compare.mjs time   (ms per second of audio: main, here)
+JIT 0.79 0.41 48% less
+--jitless 35.55 15.60 56% less
+$ fbank-compare.mjs time   (ms per second of audio: main, here)
+JIT 0.80 0.41 48% less
+--jitless 36.01 15.82 56% less
+$ fbank-compare.mjs time   (ms per second of audio: main, here)
+JIT 0.82 0.43 48% less
+--jitless 35.92 15.73 56% less
+$ --jitless engine-time.mjs
+base: {free:false,pron:'0',sec:'83',totalMsPerSec:'90.1',ort:'27.0',js:'63.0'}{free:true,pron:'0',sec:'83',totalMsPerSec:'89.4',ort:'27.0',js:'62.4'}
+base: {free:false,pron:'1',sec:'83',totalMsPerSec:'142.4',ort:'40.6',js:'101.8'}{free:true,pron:'1',sec:'83',totalMsPerSec:'145.9',ort:'40.1',js:'105.8'}
+fbank: {free:false,pron:'0',sec:'83',totalMsPerSec:'70.4',ort:'27.4',js:'43.0'}{free:true,pron:'0',sec:'83',totalMsPerSec:'68.6',ort:'26.8',js:'41.8'}
+fbank: {free:false,pron:'1',sec:'83',totalMsPerSec:'121.7',ort:'40.6',js:'81.1'}{free:true,pron:'1',sec:'83',totalMsPerSec:'125.7',ort:'40.4',js:'85.3'}
